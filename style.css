@@ -1,0 +1,314 @@
+/*Week 9 Food Truck Order Form Pitruco Pizza - External CSS */
+/* 1. General Page Styling */
+*{
+    box-sizing:border-box;
+}
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background-color: #f8f5ef;
+    color:#26332b;
+    margin:0;
+    padding:0;
+    line-height: 1.6;
+}
+/*2. Header Styling */
+header{
+    background-color:#263f32;
+    color:white;
+    text-align: center;
+    padding: 35px 20px;
+}
+header h1{
+    font-size:36px;
+    margin:0 0 10px;
+}
+header p{
+    font-size:18px;
+    margin:0;
+}
+/*Main Container */
+main{
+    max-width: 950px;
+    width: 90%;
+    margin:30px auto;
+}
+/* Food Truck Information */
+.truck-info{
+    background-color:white;
+    padding:25px;
+    margin-bottom:30px;
+    border-radius:12px;
+    text-align: center;
+    border:1px solid #ddd;
+}
+.truck-info h2{
+    color: #263f32;
+    font-size:28px;
+}
+.truck-image{
+    display:block;
+    max-width:100%;
+    width:650px;
+    height:auto;
+    margin:20px auto;
+    border-radius:10px;
+}
+/* 5. Online Order Section */
+.order-section{
+    background-color:white;
+    padding:30px;
+    border-radius:12px;
+    border:1px solid #ddd;
+}
+.order-section h2{
+    text-align:center;
+    color:#263f32;
+    font-size: 28px;
+}
+.order-section > p{
+    text-align: center;
+}
+/* 6. Form Fieldsets  */
+fieldset{
+    border:2px solid #d6dfd8;
+    border-radius: 10px;
+    padding: 22px;
+    margin: 25px 0;
+    min-width: 0;
+}
+legend{
+    font-size:20px;
+    font-weight:bold;
+    color:#263f32;
+    padding:0 10px;
+}
+/* 7. Labels and Input Fields */
+label{
+    display: block;
+    font-weight: bold;
+    margin-top:12px;
+    margin-bottom:6px;
+}
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+input[type="time"],
+select,
+textarea{
+    display: block;
+    width:100%;
+    max-width:100%;
+    padding:12px;
+    margin-bottom:15px;
+    font-size:16px;
+    font-family:inherit;
+    border:1px solid #8c9b91;
+    border-radius:6px;
+    background-color:#fff;
+    color:#26332b;
+
+}
+textarea{
+    resize:vertical;
+}
+/* Food Menu Styling */
+.menu-item{
+    display:flex;
+    align-items: flex-start;
+    gap:12px;
+    padding:15px;
+    margin-bottom:12px;
+    background: color #f5f8f4;
+    border: 1px solid #d6dfd8;
+    border-radius: 8px;
+}
+.menu-item label{
+    margin:0;
+    flex:1;
+    cursor:pointer;
+}
+.menu-item span{
+    display:block;
+    font-weight:normal;
+    font-size:14px;
+    margin-top:5px;
+    color:#48574d;
+}
+/* 9. Checkboxes and Radio Buttons */
+input[type="checkbox"],
+input[type="radio"] {
+    width:18px;
+    height:18px;
+    margin: 5px 8px 5px 0;
+    accent-color: #27613d;
+    cursor:pointer;
+}
+.option-group{
+    background-color:#f9faf8;
+    border:1px solid #d6dfd8;
+    padding: 15px;
+    margin: 18px 0;
+}
+.option-group legend{
+    font-size: 17px;
+}
+.option-group label{
+    display:inline-block;
+    margin:8px 18px 8px 0;
+    cursor: pointer;
+}
+/*19. Submit and Reset Buttons */
+.form-buttons{
+    display:flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 25px;
+}
+button{
+    padding:14px 25px;
+    border:none;
+    border-radius:7px;
+    font-size:16px;
+    font-weight:bold;
+    cursor: pointer;
+}
+.submit-btn{
+    background-color:#27613d;
+    color:white;
+}
+.submit-btn:hover{
+    background-color:#19492b;
+}
+.reset-btn{
+    background-color:#e2e6e2;
+    color:#26332b;
+}
+.reset-btn:hover{
+    background-color:#cbd3cc;
+}
+/* 11. Keyboard Accessibility */
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+button:focus-visible {
+    outline: 3px solid #d28b24;
+    outline-offset: 3px;
+}
+/* 12. Form Note */
+.form-note{
+    margin-top:25px;
+    font-size:14px;
+    color:#48574d;
+}
+/* Footer */
+footer{
+    background-color:#263f32;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margint-top: 40px;
+}
+/* Tablet Responsive Design 768px and smaller */
+@media screen and (max-width:768px) {
+    header{
+        padding:25px 15px;
+    }
+    header h1{
+        font-size: 28px;
+    }
+    header p{
+        font-size:16px;
+    }
+    main{
+        width:94%;
+        margin: 20px auto;
+    }
+    .truck-info,
+    .order-section{
+        padding: 20px;
+    }
+    .truck-info h2,
+    .order-section h2{
+        font-size: 24px;
+    }
+    fieldset{
+        padding: 15px;
+    }
+    legent{
+        font-size: 18px;
+    }
+    .truck-image{
+        width:100%;
+    }
+}
+/* Mobile Responsive Design
+390px and smaller */
+@media screen and (max-width:390px) {
+    header{
+        padding:20px 12px;
+    }
+    header h1{
+        font-size:23px;
+    }
+    header p{
+        font-size: 14px;
+    }
+    main{
+        width:96%;
+        margin: 15px auto;
+    }
+    .truck-info
+    .order-section {
+        padding: 12px;
+        margin-bottom: 15px;
+    }
+    .truck-info h2,
+    .order-section h2{
+        font-size:21px;
+    }
+    fieldset{
+        padding:10px;
+        margin:15px 0;
+    }
+    legend{
+        font-size: 16px;
+    }
+    .menu-item{
+        padding:10px;
+        gap: 8px;
+    }
+    .menu-item label{
+        font-size: 14px;
+    }
+    .menu-item span{
+        font-size: 13px;
+    }
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    input[type="date"],
+    input[type="time"],
+    select,
+    textarea{
+        font-size: 16px;
+        padding: 10px;
+    }
+    .option-group{
+        padding:10px;
+    }
+    .form-buttons{
+        flex-direction: column;
+        gap: 10px;
+    }
+    button {
+        width: 100%;
+        padding: 14px;
+    }
+    footer{
+        font-size: 13px;
+        padding: 15px;
+
+    }
+
+}

@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, intial-scale=1.0">
+        <title>Pitruco Pizza | Online Ordering</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <header>
+            <h1>Welcome to Pitruco Pizza</h1>
+            <p>Fresh Wood-Fired Pizza in Philadelphia</p>
+        </header>
+        <main>
+            <!--Food Truck Information-->
+            <section class="truck-info">
+                <h2>About Pitruco Pizza</h2>
+                <img src="pitruco.jpg"
+                     alt="Pitruco Pizza food truck"
+                     class="truck-image">
+                     <p>
+                        Pitruco Pizza is a philadelphia food truck serving delicious wood-fried pizzas made with fresh ingredients.
+                     </p>
+                     <p><strong>Location:</strong>
+                        Philadelphia, Pennsylvania
+                     </p>
+            </section>
+            <!--Online Ordering Form-->
+            <section Class="order-section">
+                <h2>Place Your Online Order</h2>
+                <P>
+                    Complete the form below to select your food and pickup preferences.
+                </P>
+                <form action="https://formspree.io/f/xppddaza" method="POST">
+                    <!--A. Customer Information-->
+                    <fieldset>
+                        <legend>A. Customer Information</legend>
+                        <label for="customerName">
+                            Full Name:
+                        </label>
+                        <input type="text"
+                               id="customerName"
+                               name="customerName"
+                               required>
+                               <label for="email">
+                                Email Address:
+                               </label>
+                               <input type="email"
+                                      id="email"
+                                      name="email"
+                                      required>
+                                <label for="phone">
+                                    Phone Number:
+                                </label>
+                                <input type="tel"
+                                       id="phone"
+                                       name="phone"
+                                       required>
+                    </fieldset>
+                    <!--B. Food Selection-->
+                    <fieldset>
+                        <legend>B. Food Selection</legend>
+                        <p>Select one or more pizza:</p>
+                        <div Class="menu-item">
+                            <input type="checkbox"
+                                   id="margherita"
+                                   name="pizza"
+                                   value="Margherita">
+                            <label for="margherita">
+                                <strong>Margherita Pizza - $13</strong>
+                                <span>
+                                    Tomato Sauce, Mozzarella, and fresh basil.
+                                </span>
+                            </label>
+                        </div>
+                        <div class="menu-item">
+                            <input type="checkbox"
+                                   id="pepperoni"
+                                   name="Pizza"
+                                   value="Pepperoni">
+                            <label for="pepperoni">
+                                <strong>Pepperoni Pizza - $15</strong>
+                                <span>
+                                    Mozzarella cheese and Classic pepperoni.
+                                </span>
+                            </label>      
+                        </div>
+                        <div class="menu-item">
+                            <input type="checkbox"
+                                   id="mushroom"
+                                   name="pizza"
+                                   value="Mushroom">
+                            <label for="mushroom">
+                                <strong>Mushroom Pizza - $15</strong>
+                                <span>
+                                    Fresh mushrooms, mozzarella, and herbs.
+                                </span>
+                            </label>
+                        </div>
+                        <div class="menu-item">
+                            <input type="checkbox"
+                                   id="sausage"
+                                   name="pizza"
+                                   value="Sausage">
+                            <label for="sausage">
+                                <strong>Sausage Pizza - $16</strong>
+                                <span>
+                                    Italian sausage, tomato sauce, and mozzarella.
+                                </span>
+                            </label>      
+                        </div>
+                        <div class="menu-item">
+                            <input type="checkbox"
+                                   id="vegetable"
+                                   name="pizza"
+                                   value="Vegetable">
+                            <label for="vegetable">
+                                <strong>Vegetable Pizza - $14</strong>
+                                <span>
+                                    Bell peppers, onions, mushrooms, and cheese.
+                                </span>
+                            </label>
+                        </div>
+                    </fieldset>
+                    <!--C.Order Customization-->
+                    <fieldset>
+                        <legend>C.Order Customization</legend>
+                        <fieldset class="option-group">
+                            <legend>Choose Pizza Size</legend>
+                            <input type="radio"
+                                   id="regular"
+                                   name="size"
+                                   value="regular"
+                                   checked>
+                            <label for="regular">Regular</label>
+                            <input type="radio"
+                                   id="large"
+                                   name="size"
+                                   value="Large">
+                            <label for="large">Large</label>       
+                        </fieldset>
+                        <fieldset class="option-group.">
+                            <legend>Additional Toppings</legend>
+                            <input type="checkbox"
+                                   id="extraCheese"
+                                   name="extras"
+                                   value="Extra Cheese">
+                            <label for="extraCheese">Extra Cheese</label>
+                            <input type="checkbox"
+                                   id="extraPepperoni"
+                                   name="extras"
+                                   value="Extra Pepperoni">
+                            <label for="extraPepperoni">Extra Pepperoni</label>
+                            <input type="checkbox"
+                                   id="extraMushrooms"
+                                   name="extras"
+                                   value="Extra Mushrooms">
+                            <label for="extraMushrooms">
+                                Extra Mushrooms
+                            </label>
+                        </fieldset>
+                        <label for="drink">
+                            Choose a Drink:
+                        </label>
+                        <select id="drink" name="drink">
+                            <option value="water">Water</option>
+                            <option value="Cola">Cola</option>
+                            <option value="lemonade">Lemonade</option>
+                            <option value="icedTea">Iced Tea</option>
+                        </select>
+                        <label for="specialInstructions">
+                            Special Instructions:
+                        </label>
+                        <textarea id="specialInstructions"
+                                  name="specialInstructions"
+                                  rows="4"
+                                  placeholder="Enter special requests"></textarea>
+                    </fieldset>
+                    <!--D. Pickup Information-->
+                    <fieldset>
+                        <legend>D.Pickup Information</legend>
+                        <label for="pickupDate">
+                            Preferred Pickup Date:
+                        </label>
+                        <input type="date"
+                               id="pickupDate"
+                               name="pickupDate"
+                               required>
+                        <label for="pickupTime">
+                            Preferred Pickup Time:
+                        </label>
+                        <input type="time"
+                               id="pickupTime"
+                               name="pickupTime"
+                               required>
+                        <label for="pickupName">
+                            Pickup Name(if different):
+                        </label>
+                        <input type="text"
+                               id="pickupName"
+                               name="pickupName">
+                        <label for="pickupInstructions">
+                            Additional Pickup Instructions:
+                        </label>
+                        <textarea id="pickupInstructions"
+                                  name="pickupInstructions"
+                                  rows="3"
+                                  placeholder="Additional pickup details"></textarea>
+                    </fieldset>
+                    <!--E. Form Buttons-->
+                    <div class="form-buttons">
+                        <button type="submit"
+                                class="submit-btn">
+                                Submit Order
+                        </button>
+                        <button type="reset"
+                                class="reset-btn">
+                                Reset 
+                        </button>        
+                    </div>
+                </form>
+                <p class="form-note">
+                    Submit your order using the form above.
+                    This form is for classroom demonstration purpose only.
+                </p>
+            </section>
+        </main>
+        <footer>
+            <p> @2026 Pitruco Pizza |
+                Week 9 Web Development Assignment
+            </p>
+            <p>
+            <a href="https://github.com/bojiamb12/week9assignment"
+            target="blank"
+            rel="noopener noreferrer">
+            My Github page
+            </p>
+        </footer>
+    </body>
+</html>
